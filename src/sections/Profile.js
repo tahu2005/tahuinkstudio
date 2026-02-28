@@ -18,8 +18,7 @@ const colors = [
     "#1877F2",
     "#c32aa3",
     "#ff0000",
-    "#ffffff",
-   
+    "#ffffff"
 ];
 
 function Button(props) {
