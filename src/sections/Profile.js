@@ -1,10 +1,11 @@
 import { IonIcon } from '@ionic/react';
 import { checkmarkCircleSharp } from 'ionicons/icons';
+import logo from '../../src/logo.jpg'
 
 const profile = {
     fullname: 'Tahu ink.studio',
-    bio: 'Tattoos don't create value in themselves.',
-    picture: 'ava.jpg',
+    bio: "Tattoos don't create value in themselves.",
+    picture: logo,
     socialMedia: [
         { name: 'Facebook', url: 'https://www.facebook.com/pham.thanh.huy.396791' },
         { name: 'Instagram', url: 'https://www.instagram.com/theyoungdes/' },
